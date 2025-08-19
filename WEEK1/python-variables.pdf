@@ -1,0 +1,249 @@
+In programming, a variable is a container (storage area) to hold data. For example,
+
+number = 10
+
+Here, the number is the variable storing the value 10.
+
+Assigning values to Variables in Python
+As we can see from the above example, we use the assignment operator = to assign a value to a variable.
+
+site_name = "Power Learn Project"
+print(site_name)
+
+In the above example, we assigned the value ‘Power Learn Project’ to the site_name variable. Then, we printed out the value assigned to site_name.
+Note: Python is a type-inferred language, so you don't have to explicitly define the variable type. It automatically knows that Power Learn Projects is a string and declares the site_name variable as a string.
+
+
+
+Changing the Value of a Variable in Python
+site_name = "Power Learn Project"
+print(site_name)
+
+# Assigning new value to site_name
+site_name = "I love coding 😊"
+print(site_name)
+
+# The output will be
+Power Learn Project
+I love coding 😊
+
+Here, the value of site_name is changed from ‘Power Learn Project’ to 'I love coding 😊'.
+
+Example: Assigning multiple values to multiple variables
+a,b,c = 5, 7, "Hello world"
+print(a) # prints 5
+print(b) # prints 5
+print(c) # prints Hello World
+
+Rules for Naming Python Variables
+Constant and variable names should have a combination of letters in lowercase (a to z) or uppercase (A to Z) or digits (0 to 9) or an underscore (_). For example:
+
+snake_case
+MACRO_CASE
+camelCase
+CapsWords
+
+Python is case-sensitive. So num and Num are different variables. For example,
+num = 55
+Num = 510
+print(num) #5
+print(Num) #510
+
+Avoid using keywords like if, True, class, etc. as variable names.
+
+More Resources:
+
+https://realpython.com/python-variables/
+https://www.simplilearn.com/tutorials/python-tutorial/python-variables
+https://www.guru99.com/variables-in-python.html
+https://www.tutorialspoint.com/python/python_variables.htm
+
+
+Understanding Python Datatypes
+
+In computer programming, data types specify the type of data that can be stored inside a variable. For example,
+
+num = 24
+
+Here, 24 (an integer) is assigned to the num variable. So the data type of num is of the int class.
+
+Python Data Types
+Data Types	-Class	                -Description
+numeric	    -int, float, complex	Holds numeric values
+string	    -str	                Holds sequence of characters
+sequence	-list, tuple ,range	    Holds collection of items
+mapping	    -dict	                Holds data in key-value pair form
+boolean	    -bool	                Holds either True or False
+set	        -set	                Holds collection of unique items
+
+
+Since everything is an object in Python programming, data types are actually classes and variables are instances(object) of these classes.
+
+Python Numeric Data type
+In Python, the numeric data type is used to hold numeric values.
+Integers, floating-point numbers and complex numbers fall under Python numbers category. They are defined as int, float and complex classes in Python.
+
+int - holds signed integers of non-limited length.
+float - holds floating decimal points and it's accurate up to 15 decimal places.
+
+We can use the type() function to know which class a variable or a value belongs to.
+
+Let's see an example,
+num1 = 55
+num2 = 5.3
+print(num1)
+print(num2)
+
+Python List Data Type
+A list is an ordered collection of similar or different types of items separated by commas and enclosed within brackets [ ]. For example,
+
+languages = ["Python", "Dart", "Web", 23]
+print(languages)
+
+Here, we have created a list named languages with 3 string values inside it.
+
+Access List Items
+To access items from a list, we use the index number (0, 1, 2 ...). For example,
+
+languages = ["Python", "Dart", "Web", 23]
+print(languages[1])
+
+In the above example, we have used the index values to access items from the languages list.
+languages[0] - access the first item from languages i.e. Python
+languages[2] - access the third item from languages i.e. Web
+
+Python Tuple Data Type
+A tuple is an ordered sequence of items same as a list. The only difference is that tuples are immutable. Tuples once created cannot be modified.
+In Python, we use the parentheses () to store items of a tuple. For example,
+
+products = ('XBox', 499.99, "Habibi", 23)
+print(products)
+
+Here, product is a tuple with a string value Xbox and integer value 499.99.
+
+Access Tuple Items
+Similar to lists, we use the index number to access tuple items in Python. For example,
+
+products = ('XBox', 499.99, "Habibi", 23)
+print(products[2])
+
+
+Python String Data Type
+String is a sequence of characters represented by either single or double quotes. For example,
+
+site_name = "Power Learn Project"
+print(site_name)
+
+In the above example, we have created string-type variables: name and message with values 'Python' and 'Python for beginners' respectively.
+
+
+Python Set Data Type
+The Set is an unordered collection of unique items. Set is defined by values separated by commas inside braces { }. For example,
+
+student_ids = {112, 114, 117, 113}
+print(student_ids)
+Here, we have created a set named student_info with 5 integer values.
+Since sets are unordered collections, indexing has no meaning. Hence, the slicing operator [] does not work.
+
+
+
+Python Dictionary Data Type
+Python dictionary is an ordered collection of items. It stores elements in key/value pairs.
+Here, keys are unique identifiers that are associated with each value.
+
+Let's see an example,
+
+capital_city = {"Kenya": "Nairobi", "Nigeria": "Lagos"}
+print(capital_city)
+
+
+
+More Resources:
+
+https://www.geeksforgeeks.org/python-data-types/
+https://realpython.com/python-data-types/
+https://www.digitalocean.com/community/tutorials/python-data-types
+https://jakevdp.github.io/PythonDataScienceHandbook/02.01-understanding-data-types.html
+
+
+
+Operators are special symbols that perform operations on variables and values. For example,
+Types of Python Operators
+Here's a list of different types of Python operators that we will learn in this tutorial.
+
+Arithmetic operators
+Assignment Operators
+Comparison Operators
+Logical Operators
+Bitwise Operators
+Special Operators
+
+1. Python Arithmetic Operators
+Arithmetic operators are used to perform mathematical operations like addition, subtraction, multiplication, etc. For example,
+
+sub = 10 - 5 # 5
+Here, - is an arithmetic operator that subtracts two values or variables.
+operator	operation	        example
++	        addition	        5 + 2 = 7
+-	        subtraction	        4 - 2 = 2
+*	        multiplication	    2 * 3 = 6
+**	        exponentiation      ( power)	4 ** 2 = 16
+/	        float division	    4 / 2 = 2
+//	        floor division	    10 // 3 = 3
+%	        modulus (remainder)	5 % 2 = 1
+
+In the above example, we have used multiple arithmetic operators,
++ to add a and b
+- to subtract b from a
+* to multiply a and b
+/ to divide a by b
+// to floor divide a by b
+% to get the remainder
+** to get a to the power b
+
+2. Python Assignment Operators
+Here's a list of different assignment operators available in Python.
+Operator	Example	Same As
+=	        x = 5	x = 5
++=	        x += 3	x = x + 3
+-=	        x -= 3	x = x - 3
+*=	        x *= 3	x = x * 3
+/=	        x /= 3	x = x / 3
+%=	        x %= 3	x = x % 3
+//=	        x //= 3	x = x // 3
+**=	        x **= 3	x = x ** 3
+&=	        x &= 3	x = x & 3
+|=	        x |= 3	x = x | 3
+^=	        x ^= 3	x = x ^ 3
+>>=	        x >>= 3	x = x >> 3
+<<=	        x <<= 3	x = x << 3
+:=	        print(x := 3)	x = 3
+                            print(x)
+Here, we have used the += operator to assign the sum of a and b to a.
+Similarly, we can use any other assignment operators according to the need.
+
+3. Python Comparison Operators
+Comparison operators compare two values/variables and return a boolean result: True or False. For example
+Here, the > comparison operator is used to compare whether a is greater than b or not.
+Operator	Name	                    Example
+==	        Equal	                    2 == 2
+!=	        Not equal	                4 != 2
+>	        Greater than	            5 > 3
+<	        Less than	                2 < 7
+>=	        Greater than or equal to	x >= y
+<=	        Less than or equal to	    x <= y
+Note: Comparison operators are used in decision-making and loops. We'll discuss more of the comparison operator and decision-making in later tutorials.
+
+
+4. Python Logical Operators
+Logical operators are used to check whether an expression is True or False. They are used in decision-making. For example,
+Operator	Description	                                                Example
+and 	    Returns True if both statements are true	                x < 5 and  x < 10
+or	        Returns True if one of the statements is true	            x < 5 or x < 4
+not	        Reverse the result, returns False if the result is true	    not(x < 5 and x < 10)
+
+More Resources:
+
+https://www.w3schools.com/python/python_operators.asp
+https://www.freecodecamp.org/news/basic-operators-in-python-with-examples/
+https://www.geeksforgeeks.org/python-operators/
